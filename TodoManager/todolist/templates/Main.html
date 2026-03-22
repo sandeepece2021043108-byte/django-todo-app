@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load static %}
+
+
+{% block title %}
+  Homepage
+{% endblock title %}
+
+
+{% block content %}
+  <div class+"container">
+    <img src="{% static 'image/books.jpg' %}" style="margin-left:130px" alt="Books Image" height="500" width="1000">
+    <div class="text-center mt-5">
+        <p class="h1"> Quick and Easy to access Task</p>
+        <p class="h4"> Stay organized. Stay productive</p>
+        <p class="h5"> Small steps every day lead to big results.</p>
+
+        <button type="button" class="btn btn-primary">Getting Started</button>
+    </div>    
+  </div>
+{% endblock content %}

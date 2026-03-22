@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contact 
+{% endblock title %}
+
+
+{% block content %}
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Contact Us</h2>
+        <p class="text-muted">Feel free to reach out to us anytime</p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Email -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <div class="mb-3">
+                        <div class="bg-primary text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                             style="width:60px;height:60px;font-size:24px;">
+                            ✉
+                        </div>
+                    </div>
+                    <h5 class="card-title">Email</h5>
+                    <p class="card-text text-muted">
+                        sy420376@gmail.com
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <div class="mb-3">
+                        <div class="bg-success text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                             style="width:60px;height:60px;font-size:24px;">
+                            ☎
+                        </div>
+                    </div>
+                    <h5 class="card-title">Mobile</h5>
+                    <p class="card-text text-muted">
+                        +91 9554686593
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Address -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <div class="mb-3">
+                        <div class="bg-danger text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                             style="width:60px;height:60px;font-size:24px;">
+                            📍
+                        </div>
+                    </div>
+                    <h5 class="card-title">Address</h5>
+                    <p class="card-text text-muted">
+                        Pune, Maharashtra, India
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock content %}
+

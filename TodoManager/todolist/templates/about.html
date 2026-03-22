@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}
+About 
+{% endblock title %}
+
+{% block content %}
+<div class="container py-5">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">About This To-Do App</h2>
+        <p class="text-muted">A simple tool to help you stay organized</p>
+    </div>
+
+    <!-- About Description -->
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+
+            <p class="text-muted">
+                This To-Do List application helps users manage their daily tasks
+                efficiently. You can add tasks, update them, and mark them as
+                completed once finished.
+            </p>
+
+            <p class="text-muted">
+                The goal of this application is to provide a simple and clean
+                interface so users can focus on completing their tasks without
+                distractions.
+            </p>
+
+        </div>
+    </div>
+
+</div>
+
+
+<!-- Features Section -->
+<div class="bg-light py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-4">
+            <h3 class="fw-bold">Features</h3>
+        </div>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5>Add Tasks</h5>
+                        <p class="text-muted">
+                            Easily create and manage your daily tasks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5>Update Tasks</h5>
+                        <p class="text-muted">
+                            Edit tasks anytime to keep your list updated.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5>Track Progress</h5>
+                        <p class="text-muted">
+                            Mark tasks as completed and track your progress.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Purpose Section -->
+<div class="container py-5 text-center">
+
+    <h3 class="fw-bold mb-3">Purpose of This Project</h3>
+
+    <p class="text-muted">
+        This project was built using Django to demonstrate how a task
+        management system works. It focuses on simplicity, productivity,
+        and learning web development concepts.
+    </p>
+
+</div>
+
+
+
+
+{% endblock content %}
+
